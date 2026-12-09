@@ -1,0 +1,7 @@
+---
+title: Alive Ltd – App Privacy Policies
+---
+
+# Alive Ltd – App Privacy Policies
+
+- [VoiceNote Reader](voicenote-reader.html)
