@@ -6,3 +6,4 @@ title: Alive Ltd – App Privacy Policies
 
 - [VoiceNote Reader](voicenote-reader.html)
 - [SnapSweep](snapsweep.html)
+- [SmartClean](smartclean.html)
