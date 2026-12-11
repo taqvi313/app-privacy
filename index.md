@@ -8,3 +8,4 @@ title: Alive Ltd – App Privacy Policies
 - [SnapSweep](snapsweep.html)
 - [SmartClean](smartclean.html)
 - [SignalMap](signalmap.html)
+- [WCompress](wcompress.html)
