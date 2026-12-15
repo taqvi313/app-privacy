@@ -27,9 +27,9 @@ If you choose to share a report card, the app saves the image to a temporary fil
 
 Android only shows nearby Wi-Fi networks and your network's name to apps that have Location permission. SignalMap asks for it for this reason only. It does not read your GPS position, it does not use Wi-Fi results to work out where you are, and it does not access location in the background. On Android 13 and later it uses the "Nearby Wi-Fi devices" permission, declared as not used for location.
 
-## Physical activity (optional)
+## Walk-assist (optional)
 
-If you turn on walk-assist, the app asks for Physical activity permission to use the phone's step counter, so pins can be placed as you walk. Step data is used on the device only and is not stored or shared.
+If you turn on walk-assist, the app uses the phone's motion sensors (accelerometer and compass) to place pins as you walk. It does not ask for the Physical activity permission. Sensor data is used on the device only and is not stored or shared.
 
 ## Advertising (Google AdMob)
 
@@ -48,7 +48,6 @@ Learn more in [How Google uses information from apps that use its services](http
 
 - **Wi-Fi state and network state**: to read your connection's signal and start Wi-Fi scans.
 - **Location** (precise and approximate) and **Nearby Wi-Fi devices** (Android 13 and later): required by Android to see nearby Wi-Fi networks. Not used to locate you.
-- **Physical activity** (optional): step counting for walk-assist only.
 - **Internet**: to load ads and the consent form, and to measure your own router's response time.
 - **Advertising ID**: used by AdMob as described above.
 
