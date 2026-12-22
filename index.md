@@ -9,3 +9,4 @@ title: Alive Ltd – App Privacy Policies
 - [SmartClean](smartclean.html)
 - [SignalMap](signalmap.html)
 - [WCompress](wcompress.html)
+- [ScanVault](scanvault.html)
