@@ -4,7 +4,7 @@ title: VoiceNote Reader – Privacy Policy
 
 # VoiceNote Reader – Privacy Policy
 
-**Last updated: 9 December 2026**
+**Last updated: 29 December 2026**
 
 VoiceNote Reader ("the app") is published by Alive Ltd ("we", "us"). This policy explains what information the app handles and why.
 
@@ -57,6 +57,10 @@ Transcripts stay on your device until you delete them or uninstall the app. Data
 ## Changes
 
 We may update this policy. Changes will be posted on this page with a new "Last updated" date.
+
+## Credits
+
+Includes [a speech model by umairmukati](https://huggingface.co/umairmukati/urdu-whisper-turbo), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Contact
 
