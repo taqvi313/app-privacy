@@ -11,3 +11,4 @@ title: Alive Ltd – App Privacy Policies
 - [WCompress](wcompress.html)
 - [ScanVault](scanvault.html)
 - [PDFSwift](pdfswift-offline.html)
+- [SnapText](snaptext-offline.html)
