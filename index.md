@@ -1,8 +1,8 @@
 ---
-title: Alive Ltd – App Privacy Policies
+title: Digitally Alive – App Privacy Policies
 ---
 
-# Alive Ltd – App Privacy Policies
+# Digitally Alive – App Privacy Policies
 
 - [VoiceNote Reader](voicenote-reader.html)
 - [SnapSweep](snapsweep.html)

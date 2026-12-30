@@ -1,1 +1,1 @@
-Privacy policies for Alive Ltd Android apps, published with GitHub Pages.
+Privacy policies for Digitally Alive Android apps, published with GitHub Pages.

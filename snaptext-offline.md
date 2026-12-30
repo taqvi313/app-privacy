@@ -6,7 +6,7 @@ title: SnapText – Privacy Policy
 
 **Last updated: 29 December 2026**
 
-SnapText: Offline OCR Scanner ("the app") is published by Alive Ltd ("we", "us").
+SnapText: Offline OCR Scanner ("the app") is published by Digitally Alive ("we", "us").
 
 ## Summary
 
@@ -62,4 +62,4 @@ Changes will be posted on this page with a new "Last updated" date.
 
 ## Contact
 
-Alive Ltd – [alivlimited@gmail.com](mailto:alivlimited@gmail.com)
+Digitally Alive – [alivlimited@gmail.com](mailto:alivlimited@gmail.com)

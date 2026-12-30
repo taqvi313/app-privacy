@@ -6,7 +6,7 @@ title: PDFSwift – Privacy Policy
 
 **Last updated: 22 December 2026**
 
-PDFSwift: PDF Merge & Split ("the app") is published by Alive Ltd ("we", "us").
+PDFSwift: PDF Merge & Split ("the app") is published by Digitally Alive ("we", "us").
 
 ## Summary
 
@@ -58,4 +58,4 @@ Changes will be posted on this page with a new "Last updated" date.
 
 ## Contact
 
-Alive Ltd – [alivlimited@gmail.com](mailto:alivlimited@gmail.com)
+Digitally Alive – [alivlimited@gmail.com](mailto:alivlimited@gmail.com)

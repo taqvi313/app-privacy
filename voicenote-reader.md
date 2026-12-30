@@ -6,7 +6,7 @@ title: VoiceNote Reader – Privacy Policy
 
 **Last updated: 29 December 2026**
 
-VoiceNote Reader ("the app") is published by Alive Ltd ("we", "us"). This policy explains what information the app handles and why.
+VoiceNote Reader ("the app") is published by Digitally Alive ("we", "us"). This policy explains what information the app handles and why.
 
 ## Summary
 
@@ -64,4 +64,4 @@ Includes [a speech model by umairmukati](https://huggingface.co/umairmukati/urdu
 
 ## Contact
 
-Alive Ltd – alivlimited@gmail.com
+Digitally Alive – alivlimited@gmail.com

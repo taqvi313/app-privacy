@@ -4,7 +4,7 @@ title: ScanVault – Privacy Policy
 
 # ScanVault – Privacy Policy
 
-Last updated 22 December 2026. ScanVault is published by Alive Ltd. Contact: [alivlimited@gmail.com](mailto:alivlimited@gmail.com).
+Last updated 22 December 2026. ScanVault is published by Digitally Alive. Contact: [alivlimited@gmail.com](mailto:alivlimited@gmail.com).
 
 ## Your scans and codes
 

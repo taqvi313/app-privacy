@@ -6,7 +6,7 @@ title: SmartClean – Privacy Policy
 
 **Last updated: 10 December 2026**
 
-SmartClean ("the app") is published by Alive Ltd ("we", "us"). This policy explains what information the app handles and why.
+SmartClean ("the app") is published by Digitally Alive ("we", "us"). This policy explains what information the app handles and why.
 
 ## Summary
 
@@ -56,4 +56,4 @@ We may update this policy. Changes will be posted on this page with a new "Last 
 
 ## Contact
 
-Alive Ltd – alivlimited@gmail.com
+Digitally Alive – alivlimited@gmail.com
